@@ -1,10 +1,10 @@
-# 豌豆四视角审稿
+# WD 四视角审稿
 
-作者：豌豆
+作者：WD
 
 稿子写完，自己怎么看都觉得还行。这个 Skill 把稿子交给四种读者，让他们从后面往回挑一遍：会在哪一句走、为什么走、换成哪一句就不走了。
 
-英文标识：`wandou-shengao`。其中 `wandou` 是"豌豆"，`shengao` 是"审稿"的拼音。
+英文标识：`wd-shengao`。其中 `wd` 是 WD 的小写标识，`shengao` 是"审稿"的拼音。
 
 ## 为什么不能自己审
 
@@ -47,12 +47,12 @@
 
 ### 方式一：安装到支持 Skill 的 AI 工具
 
-下载本仓库：点击页面上的 **Code → Download ZIP**，解压后，将文件夹命名为 `wandou-shengao`。
+下载本仓库：点击页面上的 **Code → Download ZIP**，解压后，将文件夹命名为 `wd-shengao`。
 
 以 Codex 为例，把整个文件夹放到：
 
 ```text
-~/.codex/skills/wandou-shengao/
+~/.codex/skills/wd-shengao/
 ```
 
 文件夹内应直接包含 `SKILL.md`、`agents/` 和 `references/`，避免多套一层文件夹。其他支持 Skill 的工具，按各自要求放入对应目录。
@@ -60,7 +60,7 @@
 熟悉命令行的用户也可以执行：
 
 ```bash
-git clone https://github.com/david-dy2026/wandou-shengao.git ~/.codex/skills/wandou-shengao
+git clone https://github.com/david-dy2026/wd-shengao.git ~/.codex/skills/wd-shengao
 ```
 
 如果目标文件夹已经存在，先备份自己的修改，再更新已有安装。重新打开会话后，确认工具能识别这个 Skill。
@@ -78,7 +78,7 @@ git clone https://github.com/david-dy2026/wandou-shengao.git ~/.codex/skills/wan
 ## 最简单的用法
 
 ```text
-使用 $wandou-shengao，审一下我这段稿子。
+使用 $wd-shengao，审一下我这段稿子。
 受众：【谁会看到这条内容】
 （粘贴稿子）
 ```
@@ -98,7 +98,7 @@ git clone https://github.com/david-dy2026/wandou-shengao.git ~/.codex/skills/wan
 ## 一个使用示例
 
 ```text
-使用 $wandou-shengao。
+使用 $wd-shengao。
 
 受众：想做自媒体但还没开始的上班族。
 平台：抖音口播。
@@ -124,7 +124,7 @@ git clone https://github.com/david-dy2026/wandou-shengao.git ~/.codex/skills/wan
 这版我只想确认前 3 秒行不行，别审全文。
 ```
 
-如果 AI 没有识别中文名称，改用完整标识 `$wandou-shengao`，或者直接提供 `SKILL.md`。
+如果 AI 没有识别中文名称，改用完整标识 `$wd-shengao`，或者直接提供 `SKILL.md`。
 
 ## 使用前后需要知道的事
 
@@ -140,3 +140,7 @@ git clone https://github.com/david-dy2026/wandou-shengao.git ~/.codex/skills/wan
 - [agents/openai.yaml](./agents/openai.yaml)：Codex 中的显示名称和默认调用示例。
 - [references/review-checklists.md](./references/review-checklists.md)：四个视角的追问清单、汇总模板，以及同一套动作的另外两种用法（审 AI 的回答、审自己做过的决定）。
 - [references/test-steps.md](./references/test-steps.md)：试用步骤，以及怎么判断一次审稿是不是合格。
+
+## 已安装旧版的用户
+
+如果已经安装旧版，请将本机 Skill 文件夹更新为 `wd-shengao`，并使用本仓库最新版文件。后续按上面的新名称调用。

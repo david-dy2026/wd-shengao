@@ -1,9 +1,9 @@
 ---
-name: wandou-shengao
+name: wd-shengao
 description: Review a finished Chinese draft (short-video script, article, social post, course lesson, poster copy, slide talk) through four independent reader lenses before it is published - picky user, instructional designer, newcomer, and demanding problem-solver. Use when the user asks to review, critique, stress-test, or find problems in an existing draft, or says 四视角审稿 / 挑剔的用户 / 帮我挑毛病 / 这稿行不行. Do not use to write a new draft or to polish prose without offering critique.
 ---
 
-# 豌豆四视角审稿
+# WD 四视角审稿
 
 The job is to turn "这样行不行？" into "读者会在哪一句走，以及换成哪一句就不走了".
 
